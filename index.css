@@ -1,0 +1,50 @@
+* { 
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background: #E6E6E6;
+}
+ .card-animal { 
+   margin-left: -10vw;
+   width: 40vw;
+   height: 80vh;
+   background: #e6e6e6;
+   background: linear-gradient(90deg, rgba(230, 230, 230, 1) 0%, rgba(255, 255, 255, 1) 60%);
+   display: flex;
+   flex-direction: row;
+   justify-content: flex-end;
+   border-radius: 0 15px 15px 0;
+ }
+ h1 { 
+    margin: 15px;
+    margin-right: 4vw;
+    font-size: 55px;
+    font-family:monospace;
+    color: rgb(102, 102, 102);
+  }
+.organizacao {
+    width: 24vw;
+    margin: 15px;
+    margin-right: 2vw;
+    font-size: 24px;
+    font-family:monospace;
+    text-align: auto;
+    color: rgb(51, 51, 51);
+}
+ .animal { 
+    z-index: 1;
+    width: 40vw;
+    height: 100vh;
+    background-image: url('elefante.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+ }
